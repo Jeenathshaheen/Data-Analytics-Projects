@@ -1,6 +1,6 @@
 # Data-Analytics-Projects
 
-Data analytics projects and practice using Excel, SQL, Python, Tableau and Power BI.
+Data analytics projects and practice using Excel, Python, Tableau and Power BI.
 
 ## Projects
 
