@@ -1,4 +1,4 @@
-# 🏥 Hospital Operations & Revenue Analytics Dashboard
+#  Hospital Operations & Revenue Analytics Dashboard
 
 ##  Project Overview
 An interactive two-page Hospital Operations Dashboard developed using Microsoft Power BI to analyze hospital patient visits, clinical service performance, departmental workloads, revenue trends, and payment collection risks.
